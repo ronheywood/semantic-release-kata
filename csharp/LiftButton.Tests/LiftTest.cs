@@ -12,6 +12,7 @@ public class LiftTests
     [Test]
     public void DoorsShouldBeClosedWhenLiftIsCreated()
     {
-        Assert.Pass();
+        var lift = new Lift();
+        Assert.That(lift.DoorState, Is.EqualTo(LiftDoorState.Closed));
     }
 }
